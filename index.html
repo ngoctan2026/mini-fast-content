@@ -38,5 +38,35 @@
     <div id="root"></div>
     <script type="module" src="./index.tsx"></script>
 <script type="module" src="/index.tsx"></script>
+<style>
+  /* Ẩn toàn bộ nút donate cũ */
+  button,
+  a,
+  div {
+    &[class*="coffee"],
+    &[class*="donate"],
+    &[id*="coffee"],
+    &[id*="donate"] {
+      display: none !important;
+    }
+  }
+</style>
+<a href="/coffee.html" target="_blank"
+   style="
+     position: fixed;
+     bottom: 20px;
+     right: 20px;
+     background: #ff7a18;
+     color: white;
+     padding: 14px 18px;
+     border-radius: 999px;
+     font-weight: bold;
+     text-decoration: none;
+     box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+     z-index: 999999;
+   ">
+  ☕ Mời tôi ly cà phê
+</a>
+
 </body>
 </html>
