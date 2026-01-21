@@ -1,0 +1,7 @@
+{
+  "name": "Mini Fast Content",
+  "description": "Ứng dụng tạo nội dung mạng xã hội tự động cho sản phẩm với phong cách Gen Z Việt Nam, sử dụng Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
